@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RapiVisa | Trámites de Visa e Inmigración a EE. UU. — Te manda con una sonrisa</title>
+<meta name="description" content="RapiVisa te guía paso a paso en tu trámite migratorio hacia EE. UU.: prometidos, cónyuges, familia, ciudadanía y más. Plataforma propia, soporte 7 días a la semana."/>
+<link rel="icon" href="assets/logo.png"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#dae2fc",
+                        "inverse-primary": "#bec6e0",
+                        "outline-variant": "#c6c6cd",
+                        "background": "#f7f9fb",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#291801",
+                        "primary-container": "#131b2e",
+                        "on-surface": "#191c1e",
+                        "muted-gold": "#C5A059",
+                        "secondary-fixed-dim": "#e2c19b",
+                        "surface-variant": "#e0e3e5",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2ea",
+                        "surface-dim": "#d8dadc",
+                        "on-secondary-container": "#785e3e",
+                        "secondary": "#735a3a",
+                        "primary": "#000000",
+                        "outline": "#76777d",
+                        "surface-container-low": "#f2f4f6",
+                        "tertiary-container": "#1a1b21",
+                        "on-secondary-fixed-variant": "#594325",
+                        "on-primary-fixed-variant": "#3f465b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#191c1e",
+                        "refined-bronze": "#A68966",
+                        "on-tertiary-fixed": "#1a1b21",
+                        "surface-container": "#eceef0",
+                        "surface-bright": "#f7f9fb",
+                        "success-emerald": "#004D40",
+                        "secondary-container": "#fddab2",
+                        "deep-navy": "#131B2E",
+                        "tertiary-fixed-dim": "#c6c6ce",
+                        "secondary-fixed": "#ffddb6",
+                        "inverse-on-surface": "#eff1f3",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#45464d",
+                        "on-tertiary-fixed-variant": "#45464d",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#7c839b",
+                        "surface": "#f7f9fb",
+                        "slate-gray": "#45464D",
+                        "surface-container-high": "#e6e8ea",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-primary-fixed": "#131b2e",
+                        "on-tertiary-container": "#83838b",
+                        "tertiary": "#000000",
+                        "surface-tint": "#565e74",
+                        "inverse-surface": "#2d3133"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "max-width": "1280px",
+                        "gutter": "24px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    html { scroll-behavior: smooth; }
+    .stat-card { transition: transform .2s ease; }
+    .stat-card:hover { transform: translateY(-2px); }
+    .tool-card, .service-card, .press-logo, .country-chip { transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease; }
+    .tool-card:hover, .service-card:hover { transform: translateY(-3px); border-color: #A68966; box-shadow: 0 8px 24px rgba(19,27,46,0.06); }
+    .mobile-menu { transition: max-height .25s ease, opacity .2s ease; max-height: 0; overflow: hidden; opacity: 0; }
+    .mobile-menu.open { max-height: 480px; opacity: 1; }
+    .badge-dot::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 999px; background: #004D40; margin-right: 8px; }
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-lg min-h-screen flex flex-col">
+
+<!-- Top Utility Bar -->
+<div class="w-full bg-deep-navy">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop h-9 flex justify-between items-center gap-4 overflow-x-auto">
+<div class="flex items-center gap-4 shrink-0">
+<a href="tel:+16565327029" class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-primary-container hover:text-muted-gold transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-sm" style="font-size:16px">call</span>
+656 532 7029
+</a>
+<span class="hidden sm:flex items-center gap-1.5 font-label-sm text-label-sm text-on-primary-container whitespace-nowrap">
+<span class="material-symbols-outlined text-sm" style="font-size:16px">schedule</span>
+Lun–Vie 9 a. m.–4 p. m.
+</span>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<a href="#" aria-label="LinkedIn" class="text-on-primary-container hover:text-muted-gold transition-colors">
+<svg viewBox="0 0 24 24" class="w-4 h-4 fill-current"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.7c0-1.36-.02-3.1-1.89-3.1-1.9 0-2.19 1.48-2.19 3v5.8h-4V9Z"/></svg>
+</a>
+<a href="#" aria-label="X" class="text-on-primary-container hover:text-muted-gold transition-colors">
+<svg viewBox="0 0 24 24" class="w-4 h-4 fill-current"><path d="M18.244 2H21.5l-7.5 8.57L22.75 22h-6.94l-5.43-6.66L4.13 22H1l8.02-9.17L1.5 2h7.1l4.9 6.08L18.24 2Zm-1.22 18h1.72L7.06 4H5.22l11.8 16Z"/></svg>
+</a>
+<a href="#" aria-label="Facebook" class="text-on-primary-container hover:text-muted-gold transition-colors">
+<svg viewBox="0 0 24 24" class="w-4 h-4 fill-current"><path d="M13.5 21v-7.5H16l.5-3.5h-3V7.8c0-1 .3-1.8 1.8-1.8H16.6V2.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.4v3.5h2.5V21h3.6Z"/></svg>
+</a>
+<a href="#" aria-label="Instagram" class="text-on-primary-container hover:text-muted-gold transition-colors">
+<svg viewBox="0 0 24 24" class="w-4 h-4 fill-current"><path d="M12 2.2c2.7 0 3 0 4.1.06 1.1.05 1.8.22 2.2.37.55.21.95.47 1.37.89.42.42.68.82.89 1.37.15.4.32 1.1.37 2.2.06 1.1.06 1.44.06 4.1s0 3-.06 4.1c-.05 1.1-.22 1.8-.37 2.2-.21.55-.47.95-.89 1.37-.42.42-.82.68-1.37.89-.4.15-1.1.32-2.2.37-1.1.06-1.44.06-4.1.06s-3 0-4.1-.06c-1.1-.05-1.8-.22-2.2-.37a3.7 3.7 0 0 1-1.37-.89 3.7 3.7 0 0 1-.89-1.37c-.15-.4-.32-1.1-.37-2.2C2.2 15 2.2 14.7 2.2 12s0-3 .06-4.1c.05-1.1.22-1.8.37-2.2.21-.55.47-.95.89-1.37.42-.42.82-.68 1.37-.89.4-.15 1.1-.32 2.2-.37C8.2 2.2 8.5 2.2 12 2.2Zm0 1.8c-2.65 0-2.96 0-4.02.06-.9.04-1.4.19-1.72.32-.43.17-.74.36-1.06.68-.32.32-.51.63-.68 1.06-.13.32-.28.82-.32 1.72-.06 1.06-.06 1.37-.06 4.02s0 2.96.06 4.02c.04.9.19 1.4.32 1.72.17.43.36.74.68 1.06.32.32.63.51 1.06.68.32.13.82.28 1.72.32 1.06.06 1.37.06 4.02.06s2.96 0 4.02-.06c.9-.04 1.4-.19 1.72-.32.43-.17.74-.36 1.06-.68.32-.32.51-.63.68-1.06.13-.32.28-.82.32-1.72.06-1.06.06-1.37.06-4.02s0-2.96-.06-4.02c-.04-.9-.19-1.4-.32-1.72a2.9 2.9 0 0 0-.68-1.06 2.9 2.9 0 0 0-1.06-.68c-.32-.13-.82-.28-1.72-.32C14.96 4 14.65 4 12 4Zm0 3.05a4.95 4.95 0 1 1 0 9.9 4.95 4.95 0 0 1 0-9.9Zm0 1.8a3.15 3.15 0 1 0 0 6.3 3.15 3.15 0 0 0 0-6.3Zm5.15-1.99a1.16 1.16 0 1 1-2.31 0 1.16 1.16 0 0 1 2.31 0Z"/></svg>
+</a>
+</div>
+</div>
+</div>
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky bg-surface border-b border-outline-variant z-50">
+<div class="flex justify-between items-center h-20 max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<a href="index.html" class="flex items-center gap-2">
+<img src="assets/logo.png" alt="RapiVisa" class="h-10 w-auto"/>
+</a>
+<nav class="hidden md:flex gap-8">
+<a class="text-refined-bronze font-bold border-b-2 border-refined-bronze pb-1 font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="#requisitos">Requisitos</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="#planes">Planes</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="#herramientas">Herramientas</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="faq.html">Preguntas Frecuentes</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-refined-bronze transition-colors duration-200" href="#contacto">Contacto</a>
+</nav>
+<div class="hidden md:flex items-center">
+<a href="https://wa.me/16565327029?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20tr%C3%A1mite%20migratorio" target="_blank" rel="noopener" class="flex items-center gap-2 font-label-md text-label-md bg-[#25D366] text-white px-4 py-2 rounded hover:brightness-95 transition-all">
+<svg viewBox="0 0 32 32" class="w-5 h-5 fill-current"><path d="M16.02 3C9.4 3 4.02 8.38 4.02 15c0 2.36.69 4.56 1.87 6.41L3.5 29l7.77-2.36A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.62 28 15S22.64 3 16.02 3Zm0 21.68c-1.94 0-3.75-.55-5.28-1.5l-.38-.23-4.6 1.4 1.39-4.53-.25-.39a9.6 9.6 0 0 1-1.5-5.15c0-5.35 4.35-9.7 9.63-9.7 5.28 0 9.63 4.35 9.63 9.7s-4.36 9.4-9.64 9.4Zm5.29-7.18c-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.65.15-.19.29-.75.95-.92 1.15-.17.19-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.43-.86-.76-1.44-1.71-1.6-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.65-1.57-.89-2.15-.23-.56-.47-.48-.65-.49h-.56c-.19 0-.51.07-.78.36-.27.29-1.02 1-1.02 2.43 0 1.43 1.04 2.82 1.19 3.01.15.19 2.05 3.13 4.97 4.39.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34Z"/></svg>
+WhatsApp
+</a>
+</div>
+<button id="menuBtn" class="md:hidden text-deep-navy" aria-label="Abrir menú" aria-expanded="false">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div id="mobileMenu" class="mobile-menu md:hidden bg-surface border-t border-outline-variant">
+<nav class="flex flex-col px-margin-mobile py-4 gap-4">
+<a class="text-deep-navy font-semibold font-body-md text-body-md" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant font-body-md text-body-md" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-body-md text-body-md" href="#requisitos">Requisitos</a>
+<a class="text-on-surface-variant font-body-md text-body-md" href="#planes">Planes</a>
+<a class="text-on-surface-variant font-body-md text-body-md" href="#herramientas">Herramientas</a>
+<a class="text-on-surface-variant font-body-md text-body-md" href="faq.html">Preguntas Frecuentes</a>
+<a class="text-on-surface-variant font-body-md text-body-md" href="#contacto">Contacto</a>
+<a href="https://wa.me/16565327029?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20tr%C3%A1mite%20migratorio" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 font-label-md text-label-md bg-[#25D366] text-white px-4 py-2 rounded w-full">
+<svg viewBox="0 0 32 32" class="w-5 h-5 fill-current"><path d="M16.02 3C9.4 3 4.02 8.38 4.02 15c0 2.36.69 4.56 1.87 6.41L3.5 29l7.77-2.36A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.62 28 15S22.64 3 16.02 3Zm0 21.68c-1.94 0-3.75-.55-5.28-1.5l-.38-.23-4.6 1.4 1.39-4.53-.25-.39a9.6 9.6 0 0 1-1.5-5.15c0-5.35 4.35-9.7 9.63-9.7 5.28 0 9.63 4.35 9.63 9.7s-4.36 9.4-9.64 9.4Zm5.29-7.18c-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.65.15-.19.29-.75.95-.92 1.15-.17.19-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.43-.86-.76-1.44-1.71-1.6-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.65-1.57-.89-2.15-.23-.56-.47-.48-.65-.49h-.56c-.19 0-.51.07-.78.36-.27.29-1.02 1-1.02 2.43 0 1.43 1.04 2.82 1.19 3.01.15.19 2.05 3.13 4.97 4.39.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34Z"/></svg>
+WhatsApp
+</a>
+</nav>
+</div>
+</header>
+
+<main class="flex-grow w-full">
+
+<!-- HERO / INICIO -->
+<section id="inicio" class="w-full bg-primary-container relative overflow-hidden">
+<div class="absolute inset-0">
+<img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1920&q=80" alt="" class="w-full h-full object-cover opacity-20"/>
+<div class="absolute inset-0 bg-primary-container/85"></div>
+</div>
+<div class="relative z-10 max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24 grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed-dim mb-4">Consultoría Migratoria hacia EE. UU.</span>
+<h1 class="font-display-lg text-display-lg text-on-primary mb-6 leading-tight">Te manda con una sonrisa.</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-xl mb-8">RapiVisa te acompaña en cada fase de tu trámite migratorio — USCIS, NVC y Embajada — con una plataforma propia de cuestionarios guiados y soporte humano por chat y teléfono, los 7 días de la semana.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="#contacto" class="text-center font-label-md text-label-md bg-refined-bronze text-on-primary px-6 py-3 rounded">Agendar Consultoría VIP</a>
+<a href="#servicios" class="text-center font-label-md text-label-md border border-on-primary-container text-on-primary px-6 py-3 rounded hover:border-refined-bronze transition-colors">Ver Servicios</a>
+</div>
+</div>
+<div class="md:col-span-5 flex flex-col gap-6">
+<div class="rounded-xl overflow-hidden border border-on-primary-container/20">
+<img src="https://images.unsplash.com/photo-1553697388-94e804e2f0f6?auto=format&fit=crop&w=1000&q=80" alt="Persona sosteniendo pasaportes, trámite migratorio" class="w-full h-64 md:h-72 object-cover"/>
+</div>
+<div class="bg-surface rounded-xl p-6 w-full grid grid-cols-2 gap-6 text-center">
+<div class="stat-card">
+<p class="font-headline-lg text-headline-lg text-deep-navy">60,000+</p>
+<p class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-widest mt-1">Clientes Atendidos</p>
+</div>
+<div class="stat-card">
+<p class="font-headline-lg text-headline-lg text-deep-navy">99.97%</p>
+<p class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-widest mt-1">Tasa de Aprobación Declarada</p>
+</div>
+<div class="stat-card">
+<p class="font-headline-lg text-headline-lg text-deep-navy">1,000+</p>
+<p class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-widest mt-1">Testimonios Fotográficos</p>
+</div>
+<div class="stat-card">
+<p class="font-headline-lg text-headline-lg text-deep-navy">7 días</p>
+<p class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-widest mt-1">Soporte por Chat y Teléfono</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MODELO / PROPUESTA DE VALOR -->
+<section class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-navy mb-4">Un proceso migratorio, sin la incertidumbre</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Combinamos tecnología propia con acompañamiento humano para que tu trámite avance con claridad en cada fase.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">support_agent</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Atención al Cliente</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Soporte por chat y teléfono, los 7 días de la semana.</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">quiz</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Plataforma Propietaria</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cuestionarios guiados para el llenado automático de tus formularios migratorios.</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">route</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Soporte End-to-End</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Asistencia técnica y logística durante las 3 fases clave: USCIS, NVC y Embajada.</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">gavel</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Servicios Legales Integrados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Conexión opcional con abogados independientes con licencia, mediante acuerdo separado.</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="w-full bg-surface-container-low border-y border-outline-variant scroll-mt-24">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-navy mb-4">Servicios por Tipo de Trámite</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Cubrimos las categorías migratorias más solicitadas hacia Estados Unidos.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<div class="service-card bg-surface border border-outline-variant rounded-lg p-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-refined-bronze">Prometidos</span>
+<h3 class="font-title-md text-title-md text-deep-navy my-2">Visa de Prometido K-1</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Para parejas comprometidas que planean casarse en Estados Unidos.</p>
+</div>
+<div class="service-card bg-surface border border-outline-variant rounded-lg p-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-refined-bronze">Cónyuges / Esposos</span>
+<h3 class="font-title-md text-title-md text-deep-navy my-2">Visas CR1, IR1 y K3</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Para cónyuges de ciudadanos estadounidenses que buscan reunirse en EE. UU.</p>
+</div>
+<div class="service-card bg-surface border border-outline-variant rounded-lg p-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-refined-bronze">Familia Directa</span>
+<h3 class="font-title-md text-title-md text-deep-navy my-2">Visa de Padres (IR5) e Hijos (IR2)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Reunificación familiar para padres e hijos de ciudadanos estadounidenses.</p>
+</div>
+<div class="service-card bg-surface border border-outline-variant rounded-lg p-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-refined-bronze">Estatus Legal en EE. UU.</span>
+<h3 class="font-title-md text-title-md text-deep-navy my-2">Ajuste de Estatus (AOS)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Incluye eliminación de condiciones de residencia.</p>
+</div>
+<div class="service-card bg-surface border border-outline-variant rounded-lg p-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-refined-bronze">Naturalización</span>
+<h3 class="font-title-md text-title-md text-deep-navy my-2">Ciudadanía Estadounidense (N-400)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Acompañamiento para tu solicitud de naturalización.</p>
+</div>
+<div class="service-card bg-surface border border-outline-variant rounded-lg p-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-refined-bronze">Otros</span>
+<h3 class="font-title-md text-title-md text-deep-navy my-2">Visas de Turista B1/B2</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Asesoría para trámites de visado temporal de negocios o turismo.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- REQUISITOS -->
+<section id="requisitos" class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20 scroll-mt-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<div class="md:col-span-5">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-navy mb-4">Requisitos Generales</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Cada categoría migratoria tiene requisitos específicos. En tu Consultoría VIP revisamos tu perfil a detalle, pero estos son los elementos que casi todo trámite requiere:</p>
+<a href="#contacto" class="inline-block font-label-md text-label-md bg-refined-bronze text-on-primary px-6 py-3 rounded">Revisar mi caso</a>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-deep-navy mb-2">badge</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-1">Identificación y estado civil</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Actas de nacimiento, matrimonio o divorcio según tu categoría.</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-deep-navy mb-2">payments</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-1">Capacidad económica del patrocinador</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Ingresos que cumplan con la línea de pobreza federal vigente.</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-deep-navy mb-2">description</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-1">Formularios migratorios</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Formularios oficiales completados según la categoría de tu trámite.</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-deep-navy mb-2">event_available</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-1">Historial y antecedentes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Documentación de antecedentes penales y examen médico cuando aplique.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PLANES -->
+<section id="planes" class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20 scroll-mt-24">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-navy mb-4">Planes de Consultoría Migratoria</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Soluciones estructuradas para garantizar la seguridad legal y el éxito de su proceso migratorio. Seleccione el nivel de representación que su perfil requiere.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+<!-- Básico -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded p-8 flex flex-col h-full hover:shadow-[0_4px_24px_rgba(19,27,46,0.04)] transition-shadow">
+<div class="mb-8 border-b border-outline-variant pb-6">
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Básico</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 h-12">Evaluación inicial y diagnóstico de viabilidad migratoria.</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-deep-navy">$250</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/ consulta</span>
+</div>
+</div>
+<ul class="flex-grow space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Consulta de 60 minutos con abogado senior</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Revisión preliminar de antecedentes</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Mapa de ruta migratoria sugerida</span>
+</li>
+<li class="flex items-start gap-3 opacity-50">
+<span class="material-symbols-outlined text-outline">remove</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Gestión documental completa</span>
+</li>
+</ul>
+<a href="#contacto" class="w-full block text-center py-3 border border-deep-navy text-deep-navy font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors">Agendar Consulta</a>
+</div>
+<!-- Estándar (Destacado) -->
+<div class="bg-surface-container-lowest border-2 border-deep-navy rounded p-8 flex flex-col h-full relative shadow-[0_8px_32px_rgba(19,27,46,0.06)] md:-translate-y-4">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-deep-navy text-on-primary px-4 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap">Más Recomendado</div>
+<div class="mb-8 border-b border-outline-variant pb-6">
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Estándar</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 h-12">Procesamiento integral y representación legal durante el trámite.</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-deep-navy">$1,800</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/ trámite</span>
+</div>
+</div>
+<ul class="flex-grow space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Todo lo incluido en el plan Básico</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Preparación y auditoría de expediente</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Traducciones legales certificadas (hasta 10 docs)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Seguimiento quincenal de estatus</span>
+</li>
+</ul>
+<a href="#contacto" class="w-full block text-center py-3 bg-deep-navy text-on-primary font-label-md text-label-md rounded hover:bg-slate-gray transition-colors">Iniciar Proceso</a>
+</div>
+<!-- Premium/VIP -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded p-8 flex flex-col h-full hover:shadow-[0_4px_24px_rgba(19,27,46,0.04)] transition-shadow">
+<div class="mb-8 border-b border-outline-variant pb-6">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-title-md text-title-md text-deep-navy">Premium VIP</h3>
+<span class="material-symbols-outlined text-muted-gold">workspace_premium</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 h-12">Prioridad máxima, expedición y soporte corporativo 24/7.</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-deep-navy">$4,500</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/ trámite</span>
+</div>
+</div>
+<ul class="flex-grow space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Todo lo incluido en el plan Estándar</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Procesamiento prioritario (Fast-Track)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Soporte directo 24/7 vía canal privado</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Consultoría fiscal y patrimonial básica</span>
+</li>
+</ul>
+<a href="#contacto" class="w-full block text-center py-3 bg-refined-bronze text-on-primary font-label-md text-label-md rounded hover:bg-muted-gold transition-colors">Solicitar Admisión VIP</a>
+</div>
+</div>
+</section>
+
+<!-- HERRAMIENTAS / LEAD MAGNETS -->
+<section id="herramientas" class="w-full bg-primary-container scroll-mt-24">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary mb-4">Herramientas Interactivas</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container">Resuelve tus primeras dudas en minutos con nuestras calculadoras gratuitas.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="tool-card bg-surface border border-outline-variant rounded-lg p-6 flex flex-col">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">calculate</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Requisitos de Ingresos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Calcula si tus ingresos como patrocinador cumplen la línea de pobreza federal.</p>
+<a href="#contacto" class="mt-4 font-label-md text-label-md text-refined-bronze font-semibold">Calcular →</a>
+</div>
+<div class="tool-card bg-surface border border-outline-variant rounded-lg p-6 flex flex-col">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">insights</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Probabilidad de Elegibilidad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Descubre qué tipo de visa se ajusta mejor a tu situación actual.</p>
+<a href="#contacto" class="mt-4 font-label-md text-label-md text-refined-bronze font-semibold">Calcular →</a>
+</div>
+<div class="tool-card bg-surface border border-outline-variant rounded-lg p-6 flex flex-col">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">event</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Fecha de Presentación</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Estima cuándo puedes presentar tu solicitud de ciudadanía (N-400).</p>
+<a href="#contacto" class="mt-4 font-label-md text-label-md text-refined-bronze font-semibold">Calcular →</a>
+</div>
+<div class="tool-card bg-surface border border-outline-variant rounded-lg p-6 flex flex-col">
+<span class="material-symbols-outlined text-refined-bronze text-3xl mb-3">warning</span>
+<h3 class="font-title-md text-title-md text-deep-navy mb-2">Medidor de Riesgo de RFE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Identifica factores que podrían generar una Solicitud de Evidencia Adicional.</p>
+<a href="#contacto" class="mt-4 font-label-md text-label-md text-refined-bronze font-semibold">Calcular →</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-navy mb-4">Testimonios</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Más de 1,000 testimonios fotográficos reales respaldan nuestro trabajo. Estos son ejemplos del formato — sustitúyelos por casos reales de tus clientes.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze mb-3">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">"Espacio reservado para un testimonio real de cliente sobre su experiencia con el proceso."</p>
+<p class="font-label-md text-label-md text-deep-navy font-semibold">— Nombre del Cliente, Categoría de Visa</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze mb-3">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">"Espacio reservado para un testimonio real de cliente sobre su experiencia con el proceso."</p>
+<p class="font-label-md text-label-md text-deep-navy font-semibold">— Nombre del Cliente, Categoría de Visa</p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<span class="material-symbols-outlined text-refined-bronze mb-3">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">"Espacio reservado para un testimonio real de cliente sobre su experiencia con el proceso."</p>
+<p class="font-label-md text-label-md text-deep-navy font-semibold">— Nombre del Cliente, Categoría de Visa</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="w-full bg-primary-container scroll-mt-24">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-20 grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary mb-4">Hablemos de tu caso</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-8">Agenda tu Consultoría VIP o escríbenos directamente. Nuestro equipo responde por chat y teléfono los 7 días de la semana.</p>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-refined-bronze">call</span>
+<a href="tel:+16565327029" class="font-body-md text-body-md text-on-primary">656 532 7029</a>
+</div>
+<div class="flex items-start gap-3 mb-6">
+<span class="material-symbols-outlined text-refined-bronze">schedule</span>
+<div class="font-body-md text-body-md text-on-primary-container">
+<p class="text-on-primary font-semibold mb-1">Horario de atención</p>
+<table class="text-sm">
+<tbody>
+<tr><td class="pr-4 py-0.5">Lunes</td><td>9 a. m. – 4 p. m.</td></tr>
+<tr><td class="pr-4 py-0.5">Martes</td><td>9 a. m. – 4 p. m.</td></tr>
+<tr><td class="pr-4 py-0.5">Miércoles</td><td>9 a. m. – 4 p. m.</td></tr>
+<tr><td class="pr-4 py-0.5">Jueves</td><td>9 a. m. – 4 p. m.</td></tr>
+<tr><td class="pr-4 py-0.5">Viernes</td><td>9 a. m. – 4 p. m.</td></tr>
+<tr><td class="pr-4 py-0.5">Sábado</td><td>Cerrado</td></tr>
+<tr><td class="pr-4 py-0.5">Domingo</td><td>Cerrado</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="md:col-span-7">
+<form class="bg-surface rounded-xl p-6 md:p-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="sm:col-span-1">
+<label class="font-label-md text-label-md text-deep-navy block mb-1" for="nombre">Nombre completo</label>
+<input class="w-full border border-outline-variant rounded px-3 py-2 focus:border-deep-navy focus:ring-0" id="nombre" name="nombre" type="text"/>
+</div>
+<div class="sm:col-span-1">
+<label class="font-label-md text-label-md text-deep-navy block mb-1" for="telefono">Teléfono</label>
+<input class="w-full border border-outline-variant rounded px-3 py-2 focus:border-deep-navy focus:ring-0" id="telefono" name="telefono" type="tel"/>
+</div>
+<div class="sm:col-span-2">
+<label class="font-label-md text-label-md text-deep-navy block mb-1" for="correo">Correo electrónico</label>
+<input class="w-full border border-outline-variant rounded px-3 py-2 focus:border-deep-navy focus:ring-0" id="correo" name="correo" type="email"/>
+</div>
+<div class="sm:col-span-2">
+<label class="font-label-md text-label-md text-deep-navy block mb-1" for="categoria">Categoría de interés</label>
+<select class="w-full border border-outline-variant rounded px-3 py-2 focus:border-deep-navy focus:ring-0" id="categoria" name="categoria">
+<option>Visa de Prometido (K-1)</option>
+<option>Cónyuges (CR1 / IR1 / K3)</option>
+<option>Familia Directa (IR5 / IR2)</option>
+<option>Ajuste de Estatus (AOS)</option>
+<option>Ciudadanía (N-400)</option>
+<option>Visa de Turista (B1/B2)</option>
+<option>Otro</option>
+</select>
+</div>
+<div class="sm:col-span-2">
+<label class="font-label-md text-label-md text-deep-navy block mb-1" for="mensaje">Mensaje</label>
+<textarea class="w-full border border-outline-variant rounded px-3 py-2 focus:border-deep-navy focus:ring-0" id="mensaje" name="mensaje" rows="4"></textarea>
+</div>
+<div class="sm:col-span-2">
+<button type="submit" class="w-full sm:w-auto font-label-md text-label-md bg-refined-bronze text-on-primary px-8 py-3 rounded">Enviar Mensaje</button>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-3">Este formulario aún no está conectado a un sistema de envío — requiere integración con tu backend, CRM o servicio de correo (ej. Formspree, HubSpot).</p>
+</div>
+</form>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full relative bg-deep-navy border-t border-outline-variant">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<div class="flex flex-col md:flex-row justify-between items-start gap-8 mb-10">
+<div class="max-w-sm">
+<img src="assets/logo.png" alt="RapiVisa" class="h-12 w-auto mb-3"/>
+<p class="font-body-md text-body-md text-on-primary-container">Te manda con una sonrisa. Consultoría migratoria hacia Estados Unidos con presencia en Las Vegas, Manila y Cebú.</p>
+</div>
+<div class="flex flex-wrap gap-4 md:gap-8">
+<a class="font-body-md text-body-md text-on-primary-container hover:text-muted-gold transition-colors" href="#servicios">Servicios</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-muted-gold transition-colors" href="#requisitos">Requisitos</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-muted-gold transition-colors" href="faq.html">Preguntas Frecuentes</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-muted-gold transition-colors" href="#contacto">Contacto</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-muted-gold transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-muted-gold transition-colors" href="#">X</a>
+</div>
+</div>
+<div class="border-t border-on-primary-container/20 pt-6">
+<p class="font-label-sm text-label-sm text-on-primary-container/80 mb-2">RapiVisa no es una agencia gubernamental y no está afiliada al Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS) ni a ninguna otra dependencia oficial. Los formularios migratorios oficiales son gratuitos y están disponibles directamente a través del gobierno de EE. UU.</p>
+<p class="font-label-sm text-label-sm text-on-primary-container/80 mb-4">El software y el soporte que ofrece RapiVisa no constituyen asesoría legal. La asesoría legal directa se ofrece exclusivamente a través de abogados independientes con licencia, mediante un acuerdo separado.</p>
+<p class="font-body-md text-body-md text-on-primary-container">© 2024 RapiVisa. Todos los derechos reservados.</p>
+</div>
+</div>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', isOpen);
+    });
+</script>
+</body>
+</html>
